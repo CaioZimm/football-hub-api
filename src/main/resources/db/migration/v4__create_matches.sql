@@ -1,4 +1,4 @@
-CREATE TABLE teams (
+CREATE TABLE matches (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     external_id VARCHAR(100) UNIQUE,
     competition_id BIGINT NOT NULL,
